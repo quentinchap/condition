@@ -2,7 +2,7 @@
 
 *Dernière mise à jour : 19 décembre 2026*
 
-**Provision – Réserve d'urgence du foyer** est une application Android éditée par CHAPELLE Quentin (Chap's lab).
+**Provision – Réserve d'urgence du foyer** est une application Android éditée par Chap's lab.
 
 ## En bref
 
@@ -42,7 +42,7 @@ CHAPELLE Quentin – https://github.com/quentinchap/condition/issues
 
 *Last updated: December 19, 2026*
 
-**Provision – Emergency Stock** is an Android app published by CHAPELLE Quentin (Chap's lab).
+**Provision – Emergency Stock** is an Android app published by Chap's lab.
 
 ## In short
 
