@@ -1,6 +1,6 @@
 # Politique de confidentialité – Provision
 
-*Dernière mise à jour : 19 décembre 2026*
+*Dernière mise à jour : 24 décembre 2026*
 
 **Provision – Réserve d'urgence du foyer** est une application Android éditée par Chap's lab.
 
@@ -15,6 +15,10 @@ Ton foyer, ton équipement, tes préférences, ton catalogue de produits et l'hi
 ## Caméra
 
 La caméra est utilisée **uniquement pour lire des codes-barres**, directement sur ton téléphone. Aucune image ni photo n'est enregistrée, conservée ou transmise.
+
+## Notifications
+
+Si tu actives les rappels de péremption, les notifications sont **calculées et créées sur ton téléphone**, sans passer par un serveur. Elles sont facultatives, désactivées par défaut, et l'application fonctionne sans.
 
 ## Sauvegarde par fichier
 
@@ -40,7 +44,7 @@ CHAPELLE Quentin – https://github.com/quentinchap/condition/issues
 
 # Privacy Policy – Provision
 
-*Last updated: December 19, 2026*
+*Last updated: December 24, 2026*
 
 **Provision – Emergency Stock** is an Android app published by Chap's lab.
 
@@ -55,6 +59,10 @@ Your household, equipment, preferences, product catalog and stock movement histo
 ## Camera
 
 The camera is used **only to read barcodes**, directly on your phone. No image or photo is saved, kept or transmitted.
+
+## Notifications
+
+If you turn on expiry reminders, notifications are **worked out and created on your phone**, without any server. They are optional, off by default, and the app works without them.
 
 ## File backup
 
